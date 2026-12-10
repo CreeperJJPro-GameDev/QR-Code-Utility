@@ -28,9 +28,12 @@ The application works offline and includes a graphical user interface with light
 
 ## System Requirements
 
-- Windows 11 (tested operating system).
-- No internet connection is required for generating or reading QR codes.
-- Python is not required when using the compiled executable.
+- Windows 11 (64-bit).
+- Microsoft Visual C++ v14 Redistributable (x64).
+- No separate Python installation required.
+
+If the required Microsoft runtime is not installed, download it directly from Microsoft:
+https://aka.ms/vc14/vc_redist.x64.exe
 
 ## Installation
 

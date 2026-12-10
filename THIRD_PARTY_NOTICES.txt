@@ -57,3 +57,15 @@ subject to the applicable Microsoft terms. See the Windows binary conditions
 in licenses/Python/LICENSE.txt. Microsoft does not endorse this application.
 
 All third-party copyrights belong to their respective owners.
+
+NUMPY MODIFICATION NOTICE
+This application includes NumPy 2.5.2 with modified Windows DLL import references.
+
+The following modules have been modified to reference the standard Microsoft msvcp140.dll instead of NumPy's bundled, renamed Microsoft runtime DLL:
+
+- _pocketfft_umath.cp314-win_amd64.pyd
+- _multiarray_umath.cp314-win_amd64.pyd
+
+The Microsoft Visual C++ runtime is obtained separately from Microsoft.
+
+All applicable NumPy copyright notices and license terms are retained in the licenses directory.
