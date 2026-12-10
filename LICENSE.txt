@@ -1,0 +1,51 @@
+QR CODE UTILITY - PROPRIETARY FREEWARE LICENSE
+
+Copyright © 2026 Creeper_JJ_Pro GameDev.
+All rights reserved.
+
+
+1. PERMISSION TO USE
+
+Permission is granted to download, install and use QR Code Utility free of charge for personal, educational and internal business purposes.
+
+
+2. RESTRICTIONS
+
+Without prior written permission from the copyright holder, users may not:
+
+a) Sell, resell or commercially distribute the software.
+
+b) Redistribute copies of the software.
+
+c) Modify the proprietary components of the software.
+
+d) Reverse engineer, decompile or disassemble its proprietary components, except where permitted by applicable law.
+
+e) Remove or alter copyright or ownership notices.
+
+f) Claim authorship or ownership of the software.
+
+
+3. OWNERSHIP
+
+The software is licensed, not sold. All rights to its original proprietary components remain with their respective copyright holders.
+
+
+4. THIRD-PARTY COMPONENTS
+
+This software includes third-party components governed by their respective licenses. Nothing in this agreement restricts rights granted under those licenses.
+
+
+5. DISCLAIMER
+
+The software is provided "AS IS", without warranty of any kind, express or implied.
+
+To the extent permitted by applicable law, the developer shall not be liable for damages or losses arising from the use of the software.
+
+
+6. ADDITIONAL PERMISSIONS
+
+Requests for redistribution, resale or other permissions must be approved in writing by the copyright holder.
+
+
+All rights not expressly granted are reserved.

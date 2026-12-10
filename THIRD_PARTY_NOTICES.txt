@@ -1,0 +1,59 @@
+QR CODE UTILITY 1.0.0 - THIRD-PARTY NOTICES
+
+QR Code Utility contains software from the projects listed below. The original
+application is proprietary freeware. Third-party components remain subject to
+their own license terms, which take precedence for those components.
+
+Python 3.14.3 and standard library
+https://www.python.org/
+See licenses/Python/LICENSE.txt (including Windows binary conditions and
+bundled component notices).
+
+Tcl and Tk 8.6.15
+https://www.tcl-lang.org/
+See licenses/Tcl-8.6.15/ and licenses/Tk-8.6.15/.
+
+qrcode 8.2
+https://github.com/lincolnloop/python-qrcode
+See licenses/qrcode-8.2/.
+
+Pillow 13.0.0
+https://python-pillow.org/
+See licenses/pillow-13.0.0/LICENSE, including notices for its bundled image,
+font, compression and color-management libraries.
+This software includes the work of the FreeType Project (https://freetype.org).
+This software is based in part on the work of the Independent JPEG Group.
+This software includes code from XZ Utils (https://tukaani.org/xz/).
+
+NumPy 2.5.2
+https://numpy.org/
+See licenses/numpy-2.5.2/, including OpenBLAS, LAPACK and GCC runtime notices.
+
+OpenCV / opencv-python 5.1.0.95
+https://opencv.org/
+https://github.com/opencv/opencv-python
+See licenses/opencv-python-5.1.0.95/. The upstream notices cover multiple
+platforms and may describe components not present in this Windows build.
+The separate FFmpeg video DLL was excluded from the packaged application.
+
+Charset Normalizer 3.5.2
+https://github.com/jawah/charset_normalizer
+See licenses/charset-normalizer-3.5.2/.
+
+OpenSSL 3.0.18
+https://www.openssl.org/
+See licenses/OpenSSL-3.0.18/LICENSE.txt.
+
+PyInstaller 6.22.3
+https://pyinstaller.org/
+See licenses/pyinstaller-6.22.3/COPYING.txt, including its bootloader exception.
+
+Inno Setup (installer)
+https://jrsoftware.org/
+See licenses/Inno_Setup/LICENSE.txt.
+
+Microsoft runtime components are copyrighted by Microsoft Corporation and
+subject to the applicable Microsoft terms. See the Windows binary conditions
+in licenses/Python/LICENSE.txt. Microsoft does not endorse this application.
+
+All third-party copyrights belong to their respective owners.
