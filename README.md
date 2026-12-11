@@ -46,6 +46,8 @@ The installer installs the application for the current user. The application is 
 
 ## Share QR Code Utility
 
+Scan or share this QR code to visit the official QR Code Utility repository.
+
 ![Scan to visit QR Code Utility](QR_Code_Utility.png)
 
 ## Usage
