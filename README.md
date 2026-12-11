@@ -1,13 +1,36 @@
 # QR Code Utility
 
 **Version:** 1.0.0  
-**Developer:** Creeper_JJ_Pro GameDev
+**Developer:** Creeper_JJ_Pro GameDev  
+**Platform:** Windows 11 (64-bit)  
+**Price:** Free
 
 ## About
 
-QR Code Utility is a desktop application I developed in Python for generating and reading QR codes. I wanted to make a simple application that allows users to create and customize QR codes without having to use an online generator.
+QR Code Utility is a desktop application I developed in Python for generating and reading QR codes. I wanted to make a simple application that allows users to create and customize QR codes without having to rely on an online generator.
 
 The application works offline and includes a graphical user interface with light and dark themes.
+
+## Download
+
+- **[Download the latest release from GitHub](https://github.com/CreeperJJPro-GameDev/QR-Code-Utility/releases/latest)**
+- **[Visit QR Code Utility on itch.io](https://creeper-jj-pro-gamedev.itch.io/qr-code-utility)**
+
+GitHub is the official download location. The itch.io page provides additional information, screenshots and a place for community feedback.
+
+## Screenshots
+
+### Light and Dark Modes
+
+| Light Mode | Dark Mode |
+|---|---|
+| ![Light Mode](screenshots/light_mode.png) | ![Dark Mode](screenshots/dark_mode.png) |
+
+### QR Generator and Reader
+
+| QR Generator | QR Reader |
+|---|---|
+| ![QR Generator](screenshots/generator.png) | ![QR Reader](screenshots/reader.png) |
 
 ## Features
 
@@ -25,6 +48,7 @@ The application works offline and includes a graphical user interface with light
 - Automatically save theme preferences.
 - Keyboard shortcuts.
 - Application logging with automatic log rotation.
+- Offline QR code generation and decoding.
 
 ## System Requirements
 
@@ -32,23 +56,37 @@ The application works offline and includes a graphical user interface with light
 - Microsoft Visual C++ v14 Redistributable (x64).
 - No separate Python installation required.
 
-If the required Microsoft runtime is not installed, download it directly from Microsoft:
-https://aka.ms/vc14/vc_redist.x64.exe
+If the required Microsoft runtime is not installed, download and install it directly from Microsoft:
+
+[Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe)
 
 ## Installation
 
-1. Open the Releases section of this repository.
-2. Download `QR_Code_Utility_Setup_v1.0.0.exe` from the v1.0.0 release.
-3. Run the installer and follow the instructions.
-4. Open QR Code Utility from the Start menu or the optional desktop shortcut.
+1. Open the [latest release](https://github.com/CreeperJJPro-GameDev/QR-Code-Utility/releases/latest).
+2. Download `QR_Code_Utility_Setup_v1.0.0.exe`.
+3. Verify the download using the provided `SHA256SUMS.txt` file.
+4. Run the installer and follow the instructions.
+5. Open QR Code Utility from the Start menu or the optional desktop shortcut.
 
-The installer installs the application for the current user. The application is not digitally signed; Windows may display a warning. Verify the download against the published SHA-256 checksum before installing.
+The installer installs the application for the current user.
+
+The application is not digitally signed; Windows may display a security warning. Verify the download against the published SHA-256 checksum before installing.
+
+### Download Verification
+
+To verify the installer using Windows CMD, run the following command from the directory containing the downloaded installer:
+
+`certutil -hashfile "QR_Code_Utility_Setup_v1.0.0.exe" SHA256`
+
+Compare the resulting hash with the one provided in `SHA256SUMS.txt` on the release page.
 
 ## Share QR Code Utility
 
 Scan or share this QR code to visit the official QR Code Utility repository.
 
 ![Scan to visit QR Code Utility](QR_Code_Utility.png)
+
+You can also share the [itch.io project page](https://creeper-jj-pro-gamedev.itch.io/qr-code-utility).
 
 ## Usage
 
@@ -74,25 +112,25 @@ Supported image formats include PNG, JPG, JPEG, BMP and WEBP.
 
 ### Main Menu
 
-| Shortcut | Action          |
-|----------|-----------------|
+| Shortcut | Action |
+|---|---|
 | Ctrl + 1 | Link or text QR |
 | Ctrl + 2 | Contact card QR |
-| Ctrl + 3 | Wi-Fi QR        |
-| Ctrl + 4 | Read QR code    |
-| Ctrl + 5 | About           |
-| Ctrl + T | Toggle theme    |
-| F1       | Open Help       |
+| Ctrl + 3 | Wi-Fi QR |
+| Ctrl + 4 | Read QR code |
+| Ctrl + 5 | About |
+| Ctrl + T | Toggle theme |
+| F1 | Open Help |
 
 ### QR Operations
 
-| Shortcut     | Action             |
-|--------------|--------------------|
-| Ctrl + Enter | Generate QR        |
-| Ctrl + S     | Save QR image      |
-| Ctrl + O     | Open QR image      |
-| Enter        | Decode file path   |
-| Esc          | Close current form |
+| Shortcut | Action |
+|---|---|
+| Ctrl + Enter | Generate QR |
+| Ctrl + S | Save QR image |
+| Ctrl + O | Open QR image |
+| Enter | Decode file path |
+| Esc | Close current form |
 
 Shortcuts are available in their corresponding windows.
 
@@ -114,14 +152,18 @@ Settings and logs are stored in:
 
 The application automatically creates the required directory.
 
-| File            | Purpose                                        |
-|-----------------|------------------------------------------------|
-| settings.json   | Stores application preferences                 |
+| File | Purpose |
+|---|---|
+| settings.json | Stores application preferences |
 | application.log | Stores application events, warnings and errors |
 
 Log files automatically rotate at approximately 1 MiB, with up to three backup files.
 
 ## Troubleshooting
+
+### The application does not launch
+
+Make sure the required Microsoft Visual C++ Redistributable (x64) is installed.
 
 ### The QR code fails verification
 
@@ -139,6 +181,17 @@ Make sure the selected destination is writable and that a file with the same nam
 
 Check the application log for additional information.
 
+## Support and Feedback
+
+If you encounter a bug, have a question or want to suggest a feature, you can use either of the following platforms:
+
+- [GitHub Issues](https://github.com/CreeperJJPro-GameDev/QR-Code-Utility/issues)
+- [itch.io Project Page](https://creeper-jj-pro-gamedev.itch.io/qr-code-utility)
+
+When reporting a bug, please include your application version, a description of the issue and the steps required to reproduce it.
+
+Do not include passwords, private QR code contents or other sensitive information in public bug reports.
+
 ## Built With
 
 - Python
@@ -150,16 +203,36 @@ Check the application log for additional information.
 - PyInstaller
 - Inno Setup (Windows installer)
 
-## Developer
+## Development
 
-Developed by Creeper_JJ_Pro GameDev.
+QR Code Utility was developed as a personal programming and learning project.
+
+ChatGPT was used as a learning assistant for programming guidance, code suggestions, debugging, documentation, dependency management and packaging.
+
+The application was implemented, tested and published by Creeper_JJ_Pro GameDev.
+
+## Official Links
+
+| Platform | Link |
+|---|---|
+| GitHub Repository | [QR Code Utility](https://github.com/CreeperJJPro-GameDev/QR-Code-Utility) |
+| Latest Release | [Download](https://github.com/CreeperJJPro-GameDev/QR-Code-Utility/releases/latest) |
+| itch.io | [QR Code Utility](https://creeper-jj-pro-gamedev.itch.io/qr-code-utility) |
+| Developer's GitHub | [CreeperJJPro-GameDev](https://github.com/CreeperJJPro-GameDev) |
+| Developer's itch.io | [Creeper_JJ_Pro GameDev](https://creeper-jj-pro-gamedev.itch.io/) |
 
 ## License
 
-QR Code Utility is proprietary freeware. It is free to download and use, but its source code is not publicly available.
+QR Code Utility is proprietary freeware. It is free to download and use for personal, educational and internal business purposes, but its source code is not publicly available.
 
 Modification, redistribution and resale of the proprietary software require prior written permission from the developer.
 
-See [LICENSE.txt](LICENSE.txt) for additional information. Third-party components are governed by their own licenses; see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and the [licenses](licenses/) directory.
+See [LICENSE.txt](LICENSE.txt) for additional information.
+
+Third-party components are governed by their own licenses. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and the [licenses](licenses/) directory.
+
+---
+
+Developed by **Creeper_JJ_Pro GameDev**.
 
 Copyright © 2026 Creeper_JJ_Pro GameDev. All rights reserved.
