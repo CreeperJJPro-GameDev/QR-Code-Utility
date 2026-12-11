@@ -44,6 +44,10 @@ https://aka.ms/vc14/vc_redist.x64.exe
 
 The installer installs the application for the current user. The application is not digitally signed; Windows may display a warning. Verify the download against the published SHA-256 checksum before installing.
 
+## Share QR Code Utility
+
+![Scan to visit QR Code Utility](QR_Code_Utility.png)
+
 ## Usage
 
 ### Generating a QR Code
