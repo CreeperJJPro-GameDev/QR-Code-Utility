@@ -38,13 +38,13 @@ GitHub is the official download location. The itch.io page provides additional i
 
 | Light Mode | Dark Mode |
 |---|---|
-| ![Light Mode](screenshots/light_mode.png) | ![Dark Mode](screenshots/dark_mode.png) |
+| ![Light Mode](screenshots/) | ![Dark Mode](screenshots/) |
 
 ### QR Generator and Reader
 
 | QR Generator | QR Reader |
 |---|---|
-| ![QR Generator](screenshots/generator.png) | ![QR Reader](screenshots/reader.png) |
+| ![QR Generator](screenshots/) | ![QR Reader](screenshots/) |
 
 ## Features
 
