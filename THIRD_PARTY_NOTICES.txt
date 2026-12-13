@@ -1,13 +1,10 @@
-QR CODE UTILITY 1.0.0 - THIRD-PARTY NOTICES
+QR CODE UTILITY 1.1.0 - THIRD-PARTY NOTICES
 
-QR Code Utility contains software from the projects listed below. The original
-application is proprietary freeware. Third-party components remain subject to
-their own license terms, which take precedence for those components.
+QR Code Utility contains software from the projects listed below. The original application is proprietary freeware. Third-party components remain subject to their own license terms, which take precedence for those components.
 
 Python 3.14.3 and standard library
 https://www.python.org/
-See licenses/Python/LICENSE.txt (including Windows binary conditions and
-bundled component notices).
+See licenses/Python/LICENSE.txt (including Windows binary conditions and bundled component notices).
 
 Tcl and Tk 8.6.15
 https://www.tcl-lang.org/
@@ -19,8 +16,7 @@ See licenses/qrcode-8.2/.
 
 Pillow 13.0.0
 https://python-pillow.org/
-See licenses/pillow-13.0.0/LICENSE, including notices for its bundled image,
-font, compression and color-management libraries.
+See licenses/pillow-13.0.0/LICENSE, including notices for its bundled image, font, compression and color-management libraries.
 This software includes the work of the FreeType Project (https://freetype.org).
 This software is based in part on the work of the Independent JPEG Group.
 This software includes code from XZ Utils (https://tukaani.org/xz/).
@@ -32,9 +28,42 @@ See licenses/numpy-2.5.2/, including OpenBLAS, LAPACK and GCC runtime notices.
 OpenCV / opencv-python 5.1.0.95
 https://opencv.org/
 https://github.com/opencv/opencv-python
-See licenses/opencv-python-5.1.0.95/. The upstream notices cover multiple
-platforms and may describe components not present in this Windows build.
+See licenses/opencv-python-5.1.0.95/. The upstream notices cover multiple platforms and may describe components not present in this Windows build.
 The separate FFmpeg video DLL was excluded from the packaged application.
+
+resvg_py 0.5.0
+https://pypi.org/project/resvg-py/
+https://github.com/baseplate-admin/resvg-py
+
+Copyright (C) 2024, baseplate-admin.
+
+Licensed under the MIT License.
+
+This component provides local SVG rendering functionality used by the QR code reader.
+
+The compiled resvg_py extension incorporates Rust components, including but not limited to:
+
+- resvg 0.48.1
+- usvg 0.48.1
+- PyO3 0.29.2
+- svgtypes 0.16.1
+- log 0.4.34
+- tiny-skia 0.12.0
+- tiny-skia-path 0.12.0
+
+These components and their dependencies are governed by their respective upstream license terms.
+
+The upstream software bill of materials identifies licenses including MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, Zlib, 0BSD, Unlicense, Unicode-3.0 and Apache-2.0 with the LLVM exception.
+
+Some components offer alternative licenses. Other components have additional license conditions that apply alongside their primary license.
+
+The supplied software bill of materials may identify build-time dependencies or components not present in the distributed native binary.
+
+See licenses/resvg_py/LICENSE.txt for the original resvg_py license.
+
+See licenses/resvg_py/resvg_dependencies.json for the upstream software bill of materials.
+
+See licenses/resvg_py/rust_dependencies/ for applicable upstream dependency licenses and copyright notices.
 
 Charset Normalizer 3.5.2
 https://github.com/jawah/charset_normalizer
@@ -52,13 +81,13 @@ Inno Setup (installer)
 https://jrsoftware.org/
 See licenses/Inno_Setup/LICENSE.txt.
 
-Microsoft runtime components are copyrighted by Microsoft Corporation and
-subject to the applicable Microsoft terms. See the Windows binary conditions
-in licenses/Python/LICENSE.txt. Microsoft does not endorse this application.
+Microsoft runtime components are copyrighted by Microsoft Corporation and subject to the applicable Microsoft terms. See the Windows binary conditions in licenses/Python/LICENSE.txt. Microsoft does not endorse this application.
 
 All third-party copyrights belong to their respective owners.
 
+
 NUMPY MODIFICATION NOTICE
+
 This application includes NumPy 2.5.2 with modified Windows DLL import references.
 
 The following modules have been modified to reference the standard Microsoft msvcp140.dll instead of NumPy's bundled, renamed Microsoft runtime DLL:
@@ -69,3 +98,10 @@ The following modules have been modified to reference the standard Microsoft msv
 The Microsoft Visual C++ runtime is obtained separately from Microsoft.
 
 All applicable NumPy copyright notices and license terms are retained in the licenses directory.
+
+
+THIRD-PARTY LICENSE RIGHTS
+
+Nothing in the QR Code Utility proprietary freeware license restricts rights granted under the applicable third-party licenses.
+
+The third-party components remain subject to their respective copyright notices, permissions, conditions and disclaimers.

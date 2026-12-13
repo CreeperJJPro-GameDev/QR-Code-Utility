@@ -1,6 +1,6 @@
 # QR Code Utility
 
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Developer:** Creeper_JJ_Pro GameDev  
 **Platform:** Windows 11 (64-bit)  
 **Price:** Free
@@ -9,7 +9,21 @@
 
 QR Code Utility is a desktop application I developed in Python for generating and reading QR codes. I wanted to make a simple application that allows users to create and customize QR codes without having to rely on an online generator.
 
-The application works offline and includes a graphical user interface with light and dark themes.
+The application works offline and includes a customizable graphical user interface with light and dark themes, English and Spanish language support, and PNG and SVG support.
+
+## What's New in v1.1.0
+
+- SVG vector image export.
+- SVG image reading and decoding.
+- Custom foreground and background colors for SVG images.
+- English and Spanish language support.
+- Dedicated Settings window.
+- Language selection dropdown.
+- Automatic saving of language preferences.
+- Improved interface updates when switching languages.
+- Automatic QR mask fallback when verification fails.
+- Improved filename display in the QR reader.
+- Improved logging and error handling.
 
 ## Download
 
@@ -37,15 +51,20 @@ GitHub is the official download location. The itch.io page provides additional i
 - Generate QR codes from links or plain text.
 - Generate contact card QR codes (vCard 3.0).
 - Generate Wi-Fi QR codes.
-- Read and decode QR codes from image files.
+- Read and decode QR codes from image files, including SVG.
 - Customize foreground and background colors.
 - Adjust box size, border size and error correction.
+- Supports Low, Medium, Quartile and High error correction levels.
 - Check color contrast before generating a QR code.
 - Automatically verify generated QR codes.
-- Preview and save QR codes as PNG images.
+- Automatically try alternative QR masks if verification fails.
+- Preview and save QR codes as PNG or SVG images.
+- Export scalable vector images suitable for resizing and printing.
 - Copy decoded data to the clipboard.
 - Light and dark themes.
-- Automatically save theme preferences.
+- English and Spanish interfaces.
+- Dedicated Settings window.
+- Automatically save theme and language preferences.
 - Keyboard shortcuts.
 - Application logging with automatic log rotation.
 - Offline QR code generation and decoding.
@@ -63,7 +82,7 @@ If the required Microsoft runtime is not installed, download and install it dire
 ## Installation
 
 1. Open the [latest release](https://github.com/CreeperJJPro-GameDev/QR-Code-Utility/releases/latest).
-2. Download `QR_Code_Utility_Setup_v1.0.0.exe`.
+2. Download `QR_Code_Utility_Setup_v1.1.0.exe`.
 3. Verify the download using the provided `SHA256SUMS.txt` file.
 4. Run the installer and follow the instructions.
 5. Open QR Code Utility from the Start menu or the optional desktop shortcut.
@@ -76,7 +95,7 @@ The application is not digitally signed; Windows may display a security warning.
 
 To verify the installer using Windows CMD, run the following command from the directory containing the downloaded installer:
 
-`certutil -hashfile "QR_Code_Utility_Setup_v1.0.0.exe" SHA256`
+`certutil -hashfile "QR_Code_Utility_Setup_v1.1.0.exe" SHA256`
 
 Compare the resulting hash with the one provided in `SHA256SUMS.txt` on the release page.
 
@@ -97,7 +116,17 @@ You can also share the [itch.io project page](https://creeper-jj-pro-gamedev.itc
 3. Enter the required information.
 4. Customize the QR code or leave the default settings.
 5. Click Generate QR.
-6. Preview the generated QR code and save it as a PNG image.
+6. Preview the generated QR code.
+7. Click Save QR Code and select PNG or SVG as the desired file format.
+
+### PNG and SVG Formats
+
+| Format | Description |
+|---|---|
+| PNG | Raster image suitable for general use and digital sharing. |
+| SVG | Scalable vector image that can be resized without losing image quality. |
+
+Both formats support custom QR code colors.
 
 ### Reading a QR Code
 
@@ -106,7 +135,31 @@ You can also share the [itch.io project page](https://creeper-jj-pro-gamedev.itc
 3. Decode the QR code.
 4. Copy the decoded data if needed.
 
-Supported image formats include PNG, JPG, JPEG, BMP and WEBP.
+Supported image formats include PNG, SVG, JPG, JPEG, BMP and WEBP.
+
+SVG images are rendered locally before QR code detection.
+
+### Settings
+
+Select Settings from the main menu to access:
+
+- About.
+- Help and keyboard shortcuts.
+- Light and dark theme switching.
+- Language selection.
+
+### Changing the Language
+
+1. Open Settings.
+2. Open the language dropdown.
+3. Select English or Español.
+4. The main menu and Settings window will update automatically.
+
+Your language preference is saved automatically and restored when the application is restarted.
+
+Other application windows must be closed before changing the language.
+
+Some native operating system dialogs may follow the Windows display language.
 
 ## Keyboard Shortcuts
 
@@ -118,7 +171,7 @@ Supported image formats include PNG, JPG, JPEG, BMP and WEBP.
 | Ctrl + 2 | Contact card QR |
 | Ctrl + 3 | Wi-Fi QR |
 | Ctrl + 4 | Read QR code |
-| Ctrl + 5 | About |
+| Ctrl + 5 | Settings |
 | Ctrl + T | Toggle theme |
 | F1 | Open Help |
 
@@ -154,7 +207,7 @@ The application automatically creates the required directory.
 
 | File | Purpose |
 |---|---|
-| settings.json | Stores application preferences |
+| settings.json | Stores theme and language preferences |
 | application.log | Stores application events, warnings and errors |
 
 Log files automatically rotate at approximately 1 MiB, with up to three backup files.
@@ -167,15 +220,25 @@ Make sure the required Microsoft Visual C++ Redistributable (x64) is installed.
 
 ### The QR code fails verification
 
-Try increasing the box size, using higher contrast colors or reducing the amount of data.
+The application automatically attempts alternative QR masks when verification fails.
+
+If verification continues to fail, try increasing the box size, using higher contrast colors or reducing the amount of data.
 
 ### The QR code cannot be decoded
 
 Make sure the image contains a readable QR code and that the file is not corrupted.
 
+### An SVG image cannot be decoded
+
+Make sure the SVG file is valid and contains a readable QR code. If necessary, try converting the SVG image to PNG and decoding it again.
+
 ### The image cannot be saved
 
 Make sure the selected destination is writable and that a file with the same name does not already exist.
+
+### The language cannot be changed
+
+Close all application windows except the main menu and Settings, then try again.
 
 ### Other issues
 
@@ -200,6 +263,7 @@ Do not include passwords, private QR code contents or other sensitive informatio
 - Pillow
 - OpenCV
 - NumPy
+- resvg_py (SVG rendering)
 - PyInstaller
 - Inno Setup (Windows installer)
 
